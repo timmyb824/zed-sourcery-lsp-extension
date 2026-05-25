@@ -1,0 +1,4 @@
+.ropeproject/
+extension.wasm
+Cargo.lock
+target/

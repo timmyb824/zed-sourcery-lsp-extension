@@ -1,0 +1,20 @@
+{
+  "languages": {
+    "Python": {
+      "language_servers": [
+        "sourcery",
+        "..."
+      ]
+    }
+  },
+  "lsp": {
+    "sourcery": {
+      "binary": {
+        "path": "/path/to/sourcery"
+      }
+    }
+  },
+  "env": {
+    "SOURCERY_TOKEN": "your-token-here"
+  }
+}

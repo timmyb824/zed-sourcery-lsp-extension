@@ -1,0 +1,11 @@
+id = "zed-sourcery-lsp-extension"
+name = "Zed Sourcery LSP Extension"
+description = "Sourcery AI language server for Python code improvement suggestions"
+version = "0.0.1"
+schema_version = 1
+authors = ["Timothy Bryant <timothybryant3@gmail.com>"]
+repository = "https://github.com/timmyb824/zed-sourcery-lsp-extension"
+
+[language_servers.sourcery]
+name = "Sourcery"
+languages = ["Python"]
